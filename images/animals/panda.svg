@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Panda mascot">
+  <title>Panda mascot</title>
+  <circle cx="30" cy="35" r="14" fill="#0B0B0F"/>
+  <circle cx="90" cy="35" r="14" fill="#0B0B0F"/>
+  <ellipse cx="60" cy="68" rx="40" ry="34" fill="#F4F4F1"/>
+  <ellipse cx="46" cy="60" rx="10" ry="14" fill="#0B0B0F" transform="rotate(-20 46 60)"/>
+  <ellipse cx="74" cy="60" rx="10" ry="14" fill="#0B0B0F" transform="rotate(20 74 60)"/>
+  <circle cx="46" cy="58" r="3" fill="#fff"/>
+  <circle cx="74" cy="58" r="3" fill="#fff"/>
+  <circle cx="46" cy="58" r="1.5" fill="#0B0B0F"/>
+  <circle cx="74" cy="58" r="1.5" fill="#0B0B0F"/>
+  <ellipse cx="60" cy="78" rx="4" ry="3" fill="#0B0B0F"/>
+  <path d="M56 84 Q60 88 64 84" stroke="#0B0B0F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="38" cy="74" r="2.5" fill="#FF6B5B" opacity="0.6"/>
+  <circle cx="82" cy="74" r="2.5" fill="#FF6B5B" opacity="0.6"/>
+</svg>

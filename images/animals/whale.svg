@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Whale mascot">
+  <title>Whale mascot</title>
+  <path d="M10 70 Q20 50 60 50 Q100 50 110 70 L100 78 Q90 70 60 70 Q30 70 20 78 Z" fill="#1C69D4"/>
+  <ellipse cx="80" cy="66" rx="2.4" ry="2" fill="#fff"/>
+  <circle cx="80" cy="66" r="1" fill="#0B0B0F"/>
+  <path d="M28 78 Q24 90 18 96" stroke="#1C69D4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M40 58 Q42 50 48 50" stroke="#1C69D4" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M60 50 Q60 40 56 36" stroke="#7FB3FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M68 50 Q68 40 72 36" stroke="#7FB3FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="35" cy="78" r="2" fill="#FF6B5B" opacity="0.5"/>
+</svg>

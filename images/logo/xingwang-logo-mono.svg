@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-label="Xingwang International Limited (monochrome)">
+  <title>Xingwang International Limited (monochrome)</title>
+  <desc>Single-color wordmark for use on dark or busy backgrounds.</desc>
+
+  <g transform="translate(8,8)" fill="currentColor">
+    <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    <path d="M 18 18 L 46 46 M 46 18 L 18 46"
+          stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 32 22 L 34.6 29.2 L 42 29.6 L 36 34.4 L 38 42 L 32 37.6 L 26 42 L 28 34.4 L 22 29.6 L 29.4 29.2 Z"
+          fill="currentColor"/>
+  </g>
+
+  <g transform="translate(80,0)" fill="currentColor" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+    <text x="0" y="44" font-size="30" font-weight="800" letter-spacing="2">XINGWANG</text>
+    <text x="2" y="64" font-size="11" font-weight="500" letter-spacing="6">INTERNATIONAL</text>
+  </g>
+</svg>

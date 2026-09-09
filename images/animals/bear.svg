@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bear mascot">
+  <title>Bear mascot</title>
+  <circle cx="30" cy="38" r="12" fill="#A06A3F"/>
+  <circle cx="90" cy="38" r="12" fill="#A06A3F"/>
+  <ellipse cx="60" cy="68" rx="38" ry="36" fill="#A06A3F"/>
+  <ellipse cx="60" cy="80" rx="22" ry="18" fill="#F4E4D2"/>
+  <ellipse cx="48" cy="62" rx="3" ry="4" fill="#0B0B0F"/>
+  <ellipse cx="72" cy="62" rx="3" ry="4" fill="#0B0B0F"/>
+  <ellipse cx="60" cy="76" rx="4" ry="3" fill="#0B0B0F"/>
+  <path d="M54 84 Q60 88 66 84" stroke="#0B0B0F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="38" cy="80" r="2" fill="#FF6B5B" opacity="0.6"/>
+  <circle cx="82" cy="80" r="2" fill="#FF6B5B" opacity="0.6"/>
+</svg>

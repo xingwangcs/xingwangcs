@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Otter mascot">
+  <title>Otter mascot</title>
+  <ellipse cx="60" cy="68" rx="38" ry="34" fill="#A06A3F"/>
+  <ellipse cx="60" cy="78" rx="26" ry="20" fill="#F4E4D2"/>
+  <ellipse cx="60" cy="52" rx="22" ry="18" fill="#A06A3F"/>
+  <circle cx="50" cy="50" r="3.5" fill="#0B0B0F"/>
+  <circle cx="70" cy="50" r="3.5" fill="#0B0B0F"/>
+  <circle cx="51" cy="49" r="1.2" fill="#fff"/>
+  <circle cx="71" cy="49" r="1.2" fill="#fff"/>
+  <ellipse cx="60" cy="60" rx="3" ry="2.4" fill="#0B0B0F"/>
+  <path d="M52 64 Q60 70 68 64" stroke="#0B0B0F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M40 64 L28 60 M40 70 L28 72" stroke="#0B0B0F" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="40" cy="78" r="2" fill="#FF6B5B" opacity="0.6"/>
+  <circle cx="80" cy="78" r="2" fill="#FF6B5B" opacity="0.6"/>
+</svg>

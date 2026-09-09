@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Fox mascot">
+  <title>Fox mascot</title>
+  <ellipse cx="60" cy="70" rx="40" ry="32" fill="#FF8A4C"/>
+  <path d="M28 50 L20 30 L40 38 Z M92 50 L100 30 L80 38 Z" fill="#FF8A4C"/>
+  <path d="M28 50 L24 36 L40 40 Z M92 50 L96 36 L80 40 Z" fill="#F4F4F1"/>
+  <ellipse cx="60" cy="80" rx="28" ry="20" fill="#F4F4F1"/>
+  <circle cx="48" cy="65" r="4" fill="#0B0B0F"/>
+  <circle cx="72" cy="65" r="4" fill="#0B0B0F"/>
+  <circle cx="49" cy="64" r="1.2" fill="#fff"/>
+  <circle cx="73" cy="64" r="1.2" fill="#fff"/>
+  <ellipse cx="60" cy="76" rx="3" ry="2.2" fill="#0B0B0F"/>
+  <path d="M54 80 Q60 84 66 80" stroke="#0B0B0F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="42" cy="76" r="2" fill="#FF6B5B" opacity="0.6"/>
+  <circle cx="78" cy="76" r="2" fill="#FF6B5B" opacity="0.6"/>
+</svg>

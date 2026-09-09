@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Supply chain">
+  <title>Supply chain</title>
+  <path d="M3 6h6v6H3zM15 6h6v6h-6zM3 16h6v6H3zM15 16h6v6h-6z" stroke="currentColor" stroke-width="1.6" fill="none"/>
+  <path d="M9 9h6M9 15h6M6 12v4M18 12v-4" stroke="currentColor" stroke-width="1.6" fill="none"/>
+</svg>

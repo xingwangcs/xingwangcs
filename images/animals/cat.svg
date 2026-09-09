@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Cat mascot">
+  <title>Cat mascot</title>
+  <path d="M22 38 L34 18 L40 38 Z M98 38 L86 18 L80 38 Z" fill="#D4AF37"/>
+  <ellipse cx="60" cy="70" rx="40" ry="36" fill="#D4AF37"/>
+  <path d="M44 60 L50 56 L52 62 Z M76 60 L70 56 L68 62 Z" fill="#0B0B0F"/>
+  <ellipse cx="46" cy="60" rx="2.4" ry="4" fill="#1C69D4"/>
+  <ellipse cx="74" cy="60" rx="2.4" ry="4" fill="#1C69D4"/>
+  <circle cx="46" cy="60" r="1.4" fill="#0B0B0F"/>
+  <circle cx="74" cy="60" r="1.4" fill="#0B0B0F"/>
+  <path d="M58 72 L60 76 L62 72 Z" fill="#FF6B5B"/>
+  <path d="M55 78 Q60 82 65 78" stroke="#0B0B0F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M34 78 L24 76 M86 78 L96 76 M32 84 L22 84 M88 84 L98 84" stroke="#0B0B0F" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="36" cy="78" r="1.5" fill="#FF6B5B" opacity="0.6"/>
+  <circle cx="84" cy="78" r="1.5" fill="#FF6B5B" opacity="0.6"/>
+</svg>

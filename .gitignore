@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+.npmrc
+.pnpm-store/
+
+# Internal artifacts — never commit
+github.txt
+SEPC.txt
+docs/
+*.log
+
+# OS temp
+*.tmp
+*.bak

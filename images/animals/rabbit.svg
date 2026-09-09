@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Rabbit mascot">
+  <title>Rabbit mascot</title>
+  <path d="M44 18 Q40 38 48 50 L52 50 Q56 36 52 18 Z M76 18 Q80 38 72 50 L68 50 Q64 36 68 18 Z" fill="#F4F4F1"/>
+  <ellipse cx="48" cy="36" rx="3" ry="14" fill="#FF6B5B"/>
+  <ellipse cx="72" cy="36" rx="3" ry="14" fill="#FF6B5B"/>
+  <ellipse cx="60" cy="74" rx="38" ry="34" fill="#F4F4F1"/>
+  <ellipse cx="50" cy="68" rx="3.5" ry="5" fill="#0B0B0F"/>
+  <ellipse cx="70" cy="68" rx="3.5" ry="5" fill="#0B0B0F"/>
+  <circle cx="50" cy="66" r="1" fill="#fff"/>
+  <circle cx="70" cy="66" r="1" fill="#fff"/>
+  <ellipse cx="60" cy="80" rx="2.4" ry="1.8" fill="#FF6B5B"/>
+  <path d="M55 86 Q60 90 65 86" stroke="#0B0B0F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="42" cy="80" r="2" fill="#FF6B5B" opacity="0.5"/>
+  <circle cx="78" cy="80" r="2" fill="#FF6B5B" opacity="0.5"/>
+</svg>
